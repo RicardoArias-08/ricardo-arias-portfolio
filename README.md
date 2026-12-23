@@ -8,6 +8,8 @@ Personal portfolio highlighting Ricardo's business analytics, workforce planning
 - `assets/ricardo-arias.png` is the profile photo.
 - `assets/Ricardo_Arias_Resume.pdf` is the résumé download.
 
-## Updating the site
+## Publishing and updating the site
 
-Edit the relevant file, then commit and push the change to the `main` branch. GitHub Pages will publish the update automatically. Replace the résumé PDF or profile photo in `assets/` to update those files.
+To publish with GitHub Pages, open the repository's **Settings → Pages** and choose **Deploy from a branch**, then select the `main` branch and `/ (root)` folder. After Pages is enabled, edits pushed to `main` will publish automatically.
+
+Edit `index.html` for page content and styles. Replace the résumé PDF or profile photo in `assets/` to update those files.
